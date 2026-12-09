@@ -3,7 +3,7 @@
 Navigable overview of the RCBot2-Empires bot project. It condenses the [README](https://github.com/jtg007/rcbot2-empires/blob/main/README.md), the
 contributor notes ([AGENTS.md](https://github.com/jtg007/rcbot2-empires/blob/main/AGENTS.md), [docs/OPEN_WORK.md](https://github.com/jtg007/rcbot2-empires/blob/main/docs/OPEN_WORK.md)) and the code into short pages.
 
-State: 2026-12-07. Each page names the sources it summarizes so it can be refreshed later. When the wiki and the code disagree, the code wins.
+State: 2026-12-09. Each page names the sources it summarizes so it can be refreshed later. When the wiki and the code disagree, the code wins.
 
 ## What this project is
 
@@ -48,6 +48,7 @@ Yardstick for every change: 10-bot matches at 1x on `emp_crossroads` (no flags) 
 | [README.md](https://github.com/jtg007/rcbot2-empires/blob/main/README.md) | feature list, settings, known issues |
 | [AGENTS.md](https://github.com/jtg007/rcbot2-empires/blob/main/AGENTS.md) | contributor rules, build/test commands, known facts |
 | [docs/FAQ.md](https://github.com/jtg007/rcbot2-empires/blob/main/docs/FAQ.md) | community FAQ for server admins and players |
+| [docs/UPDATING.md](https://github.com/jtg007/rcbot2-empires/blob/main/docs/UPDATING.md) | dedicated-server updater guide (`update_rcbot2.sh` / `update_rcbot2.ps1`) |
 | [docs/OPEN_WORK.md](https://github.com/jtg007/rcbot2-empires/blob/main/docs/OPEN_WORK.md) | open work with stable item IDs and priority order |
 | [docs/WINDOWS.md](https://github.com/jtg007/rcbot2-empires/blob/main/docs/WINDOWS.md) | Windows status and porting guide |
 | [EMPIRES_ANALYSIS_RECORDER.md](https://github.com/jtg007/rcbot2-empires/blob/main/EMPIRES_ANALYSIS_RECORDER.md) | analysis recorder |
